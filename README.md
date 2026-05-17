@@ -24,6 +24,3 @@ I specialize in transforming raw data into **decision-ready insights** and build
 
 ##  Let's Connect
 - **X (Twitter):** [@AyanKhann15](https://x.com/AyanKhann15)
-- **LinkedIn:** [Ayan Khan](https://www.linkedin.com/in/ayan-khan-data-analyst/) *(Update with your actual URL)*
-
-> *"I don't just build tools; I solve business problems that haven't been automated yet."*
